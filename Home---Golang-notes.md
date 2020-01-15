@@ -99,7 +99,21 @@ Zero Value: false
     m m uint16 = 42 // unsigned int
 >int8, int16, int32, int64 uint8, 16 32 64
  
- Operators: + - * / % logic: &  |  ^  &^ shifts: << >>
+ Operators:
+
+| + | - | * | / | % |
+|-|-|-|-|-|
+
+ logic:
+
+ | & | \| | ^ |  &^ | 
+ |-|-|-|-|
+
+shifts:
+
+ | << | >> |
+ |-|-|
+
 operations between two different int types doesnt work -> type conversion
  
 ###### Floats: 
@@ -107,7 +121,11 @@ operations between two different int types doesnt work -> type conversion
     n := 3.14
     n = 13.7e72
     n = 2.1E14
- Operators: + - * / 
+ Operators: 
+
+| + | - | * | / |
+|-|-|-|-|
+
 Numeric type zero Value: 0
 ###### Complex Numbers:
 
@@ -123,7 +141,10 @@ Numeric type zero Value: 0
 >2, float32
 
  
- Operators: + - * / 
+ Operators:
+
+| + | - | * | / |
+|-|-|-|-| 
  
 Zero Value: (0+0i)
 ###### String types
@@ -355,8 +376,10 @@ Composition should not be used for inheritance, better use interfaces.
 		} else {
 			/....
 Operators: 
+
 | < | > | <= | => | && | \|\| | == | != | !|
-|-|-|-|-|-|-|-|-|-
+|-|-|-|-|-|-|-|-|-|
+
 
 - lazy evaluation: && and || will exit early when one operand is 0 (&&)/1 (||)
 
